@@ -3,19 +3,16 @@
 
 ## 💡 À propos de moi
 
-Je suis actuellement **Développeuse Web et Web Mobile**, à la recherche d'une alternance Conceptrice Développeuse d'Applications, </br> 
-après **8 ans d’expérience** en tant qu’**Assistante qualité** :
+Je suis Développeuse Web et Web Mobile, actuellement en formation Conceptrice Développeuse d'Applications (CDA) à l'ENI École Informatique, de novembre 2026 à mai 2027. Je réaliserai mon stage du 29 mars au 21 mai 2027. Après l'obtention du titre CDA 🤞, je souhaiterais poursuivre vers un bac +5 en alternance ou trouver un emploi dans la tech.
 
-* 🧪 **5 ans** en **Santé** dans les **Dispositifs Médicaux de Diagnostics In Vitro**,
-* 🐖 **3 ans** en **Agroalimentaire** </br>
+J'ai travaillé 8 ans en qualité, comme assistante qualité puis chargée qualité et affaires réglementaires :
 
-et **5 ans d’expérience** en tant que **Technicienne de laboratoire d'analyses médicales**.
+* 🧪 5 ans en Santé, dans les Dispositifs Médicaux de Diagnostic In Vitro
+* 🐖 3 ans en Agroalimentaire
+
+Avant cela, j'ai été technicienne de laboratoire d'analyses médicales pendant 5 ans.
 
 Toujours en train d'apprendre, j'aime saisir chaque occasion d'échanger avec des passionné·e·s de la tech lors des meetups et événements locaux à Montpellier, pour élargir mon réseau et continuer ma montée en compétences.
-
-📢 **RECHERCHE ALTERNANCE </br>
-Conceptrice 𝗗𝗲́𝘃𝗲𝗹𝗼𝗽𝗽𝗲𝘂𝘀𝗲 d'Applications** </br>
-📆 **Octobre 𝟮𝟬𝟮𝟲**
 
 ---
 ## 💻 Expériences professionnelles
@@ -31,6 +28,11 @@ Du 09 mars au 07 mai 2026**
 ---
 ## 📚 Formations
 
+**ENI École Informatique (Campus en ligne, 100 % à distance)**
+- 🎓 **Conceptrice Développeuse d'Applications </br>
+  Du 23 novembre 2026 au 21 mai 2027** </br>
+  Titre Professionnel RNCP 37873 | Niveau 6 (Bac+3/4) | En cours 📚
+
 **BeWeb — École Régionale du Numérique (Béziers)**
 - ✅ **Développeuse Web et Web Mobile </br>
   Du 08 septembre 2025 au 05 juin 2026** </br>
@@ -42,22 +44,8 @@ Du 09 mars au 07 mai 2026**
   Promo : Foundation @SIM | TOU S4 | 25v </br>
   🎯 Valider mon projet et découvrir concrètement les réalités du métier de UX/UI Designer et développeuse d'applications.
 
-**OpenClassrooms**
-- ✅ Découvrez les métiers de développeur  
-- ✅ Utiliser la ligne de commande dans un terminal  
-- ✅ Gérer du code avec Git et GitHub  
-- 🔄 Mettre en place votre environnement front-end *(40 % complété)*
-- ⏳ Créer votre site web avec HTML5 et CSS3 *(0 %)*
-- 🔄 Développement — Concevez votre site web avec PHP et MySQL *(52 % complété)*
-- 🔄 Développement — Adoptez les API REST pour vos projets web *(63 % complété)*
-- 🔄 Systèmes & Réseaux — Optimisez votre déploiement en créant des conteneurs avec Docker *(27 % complété)*
-  
-**Codecademy**
-<br>
-<a href="https://www.codecademy.com/profiles/MarinaCassagne">Lien de mon profil Codecademy<a>
-- ✅ Learn HTML
-- ✅ Learn CSS
-- ✅ Learn Javascript
+**Autoformation** </br>
+OpenClassrooms (Git et GitHub, ligne de commande, PHP et MySQL, API REST, Docker) et Codecademy (HTML, CSS, JavaScript)
 
 ---
 
@@ -69,27 +57,23 @@ React Bootstrap </br>
 
 **BACK-END** </br>
 PHP Symfony Node.js NestJS </br>
-TypeScript MikroORM Doctrine SQL </br>
+TypeScript MikroORM Doctrine SQL Transact-SQL </br>
 
 **BASE DE DONNÉES** </br>
-MySQL PostgreSQL MySQL Workbench </br>
-phpMyAdmin DbGate </br>
+MySQL PostgreSQL SQL Server </br>
+MySQL Workbench phpMyAdmin DbGate </br>
+
+**CONCEPTION** </br>
+UML Modélisation des données Agile (Scrum) </br>
 
 **UX / UI DESIGN** </br>
 Figma (Design, FigJam) Photoshop </br>
 
 **OUTILS** </br>
 Git GitHub GitLab Docker </br>
-VS Code Claude Trello </br>
+VS Code WebStorm Claude Trello </br>
 Teams Discord </br>
 Pack Office (Word, Excel, PowerPoint), Keynote </br>
-
-**IOS** </br>
-Swift SwiftUI Xcode </br>
-
-**LANGUE** </br>
-Anglais B1 écrit / A2 oral </br>
-
 ---
 
 ## 🛠️ Exercices et petits projets
